@@ -69,3 +69,6 @@ wheels/
 !.vscode/settings.json
 !.vscode/extensions.json
 .hbuilderx/
+
+# ===== WorkBuddy 本地项目数据 =====
+.workbuddy/
